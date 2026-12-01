@@ -5,7 +5,10 @@ public class Demo {
         MyThread t1 = new MyThread();
         t1.start();
         RunnableInterface r1 = new RunnableInterface();
-        Thread t2 = new Thread(r1);
+        Thread t2 = new Thread(()->{
+            System.out.println("name of My thread is: "+Thread.currentThread().getName());
+        });
         t2.start();
+
     }
 }
