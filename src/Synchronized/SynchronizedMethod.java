@@ -1,6 +1,6 @@
 package Synchronized;
 
-public class SysnchronizedMethod {
+public class SynchronizedMethod {
     static void main(String[] args) {
         Test test = new Test();
         Thread t1 = new Thread(() -> {
