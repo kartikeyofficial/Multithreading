@@ -11,6 +11,7 @@ public class SynchronizedMethod {
         });
         t1.start();
         t2.start();
+//        hjdvvchjdvchds
 
     }
 }
